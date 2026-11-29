@@ -54,6 +54,7 @@
 | [urban-routes-automation](https://github.com/deicyhernandez-qa/urban-routes-automation) | Automatización E2E | 8 tests | — | Python · Selenium · pytest · POM |
 | [urban-scooter-qa](https://github.com/deicyhernandez-qa/urban-scooter-qa) | Proyecto Final · Web + Móvil + API | 75+ | 23 | Postman · Jira · SQL · Android · draw.io |
 | [compliancetracker-qa](https://github.com/deicyhernandez-qa/compliancetracker-qa) | QA Web & Portal SaaS · Producto Real | 69 hallazgos | — | Excel · Revisión con desarrollador |
+| [selenium-webdriver-python](https://github.com/deicyhernandez-qa/selenium-webdriver-python) | Automatización E2E · Mejora continua | 9 tests | — | Python · Selenium · pytest · POM |
 
 ---
 
